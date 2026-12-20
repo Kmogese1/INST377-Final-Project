@@ -13,7 +13,7 @@ app.use(express.static(__dirname + "/public", { index: false }));
 
 // Initialize Supabase Client
 const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_KEY;
+const supabaseKey = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_KEY;
 const local = !supabaseUrl && !supabaseKey && !process.env.VERCEL;
 const file = process.env.TRIP_FILE || "trips.json";
 const supabase =
