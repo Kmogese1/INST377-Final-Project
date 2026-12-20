@@ -1,6 +1,6 @@
 # TripReady
 
-[Open TripReady](https://inst-377-final-project-eight-jet.vercel.app/)
+[Open TripReady](https://inst377-final-project-zeta.vercel.app/)
 
 I made TripReady for INST377 so you can check the weather and public holidays in one place. Search for a city to see its seven-day forecast. You can also check holidays for this year or next year and save cities for later.
 
