@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | TripReady</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="site-name" href="index.html"><i data-lucide="compass"></i> TripReady</a>
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="plan.html">Trip summary</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-box">
+      <h1>Look up a city</h1>
+      <p>Check the seven-day forecast and see which public holidays fall during your trip.</p>
+      <form action="plan.html" method="get">
+        <input type="search" name="q" aria-label="City name" placeholder="Enter a city" required minlength="2" maxlength="80">
+        <button type="submit"><i data-lucide="search"></i> Search</button>
+      </form>
+      <p class="examples">
+        Try <a href="plan.html?q=Paris">Paris</a>,
+        <a href="plan.html?q=Tokyo">Tokyo</a> or
+        <a href="plan.html?q=Lisbon">Lisbon</a>
+      </p>
+    </section>
+
+    <section class="saved">
+      <h2><i data-lucide="bookmark"></i> Saved cities</h2>
+      <ul id="saved"></ul>
+      <p id="empty" hidden>No saved cities yet. Open a trip summary and choose <strong>Save city</strong>.</p>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    Weather and cities from <a href="https://open-meteo.com/">Open-Meteo</a> and
+    <a href="https://www.geonames.org/">GeoNames</a>.
+    Holidays from <a href="https://nagerholidays.com/">Nager.Holidays</a>.
+  </footer>
+</body>
+</html>

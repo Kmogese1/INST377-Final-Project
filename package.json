@@ -1,0 +1,31 @@
+{
+  "name": "tripready",
+  "version": "1.0.0",
+  "description": "TripReady travel planner for INST377",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node index.js",
+    "postinstall": "node vendor.js",
+    "dev": "nodemon --watch index.js index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "chart.js": "^4.6.3",
+    "lucide": "^0.468.0"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "private": true,
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

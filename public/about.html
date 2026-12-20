@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | TripReady</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="site-name" href="index.html"><i data-lucide="compass"></i> TripReady</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="plan.html">Trip summary</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <h1>About TripReady</h1>
+      <p>
+        It’s easy to check the weather before a trip and still miss a holiday.
+        Say you’re planning to visit a museum in Paris on a Monday. The forecast
+        looks great, but it’s Easter Monday and the museum might have different hours.
+        That’s why TripReady puts the forecast and the holiday calendar on the same page.
+      </p>
+
+      <h2>How it works</h2>
+      <p>
+        Try searching for <a href="plan.html?q=Paris">Paris</a>. You can pick
+        Paris in France or Paris in Texas from the list.
+        The forecast uses the city’s coordinates. The holiday list uses the country.
+      </p>
+      <p>
+        The forecast covers the next seven days, starting today in that city.
+        You can look up holidays for this year and next year. Local holidays
+        and individual opening hours can vary, so check with the place you plan to visit.
+      </p>
+
+      <h2>Where do saved cities go?</h2>
+      <p>
+        Choose <strong>Save city</strong> on the trip summary to add a shortcut
+        to the home page. Each time you open it, you get the latest forecast.
+        Your list is tied to this browser. Clearing site data or switching devices
+        means you won’t see the same list.
+      </p>
+      <a href="index.html">Back to city search</a>
+    </article>
+  </main>
+
+  <footer>
+    Weather and cities from <a href="https://open-meteo.com/">Open-Meteo</a> and
+    <a href="https://www.geonames.org/">GeoNames</a>.
+    Holidays from <a href="https://nagerholidays.com/">Nager.Holidays</a>.
+  </footer>
+</body>
+</html>
