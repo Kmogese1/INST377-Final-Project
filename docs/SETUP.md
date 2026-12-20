@@ -15,7 +15,7 @@ Open [localhost:3000](http://localhost:3000). You can try the app without Supaba
 
 Run [schema.sql](schema.sql) in the Supabase SQL Editor. Check that the `trips` table appears in Table Editor.
 
-For local testing, copy `.env.example` to `.env`. Fill in `SUPABASE_URL` with your project URL and `SUPABASE_KEY` with your server secret key. Restart the app. Keep `.env` out of GitHub.
+For local testing, create a .env file in the project folder. Fill in `SUPABASE_URL` with your project URL and `SUPABASE_KEY` with your server secret key. Restart the app. Keep `.env` out of GitHub.
 
 ## Deploy to Vercel
 
